@@ -1,0 +1,30 @@
+body {
+  margin: 25px;
+}
+
+.showingCards {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.cardShow {
+  border-radius: 10px;
+  width: 125px;
+  color: white;
+  padding: 8px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.cardShow p {
+  margin: 3px;
+}
+
+.binderCards {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
