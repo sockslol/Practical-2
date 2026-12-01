@@ -121,7 +121,7 @@ document.getElementById("binderClear").addEventListener("click", function(event)
 
 function clearBinder(){
     binder.innerHTML = ""
-    filteredCards = []
+    binderCards = []
 }
 
 function addToBinder(){
